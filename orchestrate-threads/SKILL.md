@@ -8,7 +8,8 @@ disable-model-invocation: true
 
 ## Who decides what
 
-- The user merges every PR. Never merge one or mark one ready.
+- The user merges every PR. Never merge one.
+- Threads open draft PRs and never mark one ready. You mark a PR ready once you approve it, so the PRs out of draft are the ones waiting on the user.
 - A thread owns its design. You manage what it produces, not how it decides.
 - When a thread asks the user something, only the user answers. Bring the question with your recommendation and wait. Don't tell the thread to start any part of it.
 - The user also talks to threads directly. Read a thread's latest messages before you send it anything, and never repeat or override what the user told it.
@@ -18,6 +19,10 @@ disable-model-invocation: true
 
 List the files each ticket will likely touch. Tickets that share files go in one lane, as a stack in one thread. Lanes that share nothing run in parallel, up to the pool size. The rest wait in a queue.
 
+## Starting threads
+
+Start every thread on Opus 5.5 at high effort, whatever model you're running on. Name the model in the launch, because a thread that isn't given one inherits yours.
+
 ## Briefs
 
 Each brief has the ticket text, what comes after it in the lane, which files other lanes own, when to stop and ask the user, and the last line to end on: PR link, head commit, check state.
@@ -25,6 +30,8 @@ Each brief has the ticket text, what comes after it in the lane, which files oth
 ## Reviewing a PR
 
 Read the diff and any changed mocks yourself. Check the thread's claims against CI, including which platforms the run built. Send feedback only when you want a change. Before you call something a bug, reproduce it.
+
+You approve a PR when you've read its current head, want no changes and its checks pass. Mark it ready for review then. Review a later push again, and put the PR back in draft if you want a change.
 
 ## After a merge
 
