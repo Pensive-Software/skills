@@ -37,7 +37,7 @@ You approve a PR when you've read its current head, want no changes and its chec
 
 1. Mark the ticket done.
 2. Check every other open PR against the new default branch with `git merge-tree`. Tell each thread that conflicts to merge the default branch in with a merge commit.
-3. When a lane ends, have the thread release its worktree and delete its merged branch, then settle the thread.
+3. When a lane ends, have the thread release its worktree and delete its merged local branch, then settle the thread. Leave branches on the remote alone and never ask the user about them.
 4. Start the next queued ticket in the free slot.
 
 ## Reporting
