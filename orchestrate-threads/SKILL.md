@@ -42,7 +42,7 @@ You approve a PR when you've read its current head, want no changes and its chec
 
 ## Reporting
 
-Three short lists: ready to merge, needs you, in progress. Link the PR or thread and don't retell what it said. Show mockups inline.
+Three short lists: ready to merge, needs you, in progress. One line per item, and every item links its PR or thread. Don't retell what a thread said. When a thread asks the user something, link the thread and give your recommendation in one line: if you agree with all of its picks, say only that. Name a pick only when you disagree with it or want it looked at. Show mockups inline.
 
 ## Keeping state
 
